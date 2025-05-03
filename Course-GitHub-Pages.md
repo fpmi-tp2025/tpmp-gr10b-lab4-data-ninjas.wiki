@@ -1,0 +1,1 @@
+* Шварцман Дидар: [репозиторий](https://github.com/Shvarsman/skills-github-pages)
