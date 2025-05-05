@@ -1,7 +1,7 @@
 # Задание 1 - проект "Покупатель"
 
 # Диаграмма вариантов использования
-![diagram-usecase](https://github.com/user-attachments/assets/399b270d-278f-4784-99f9-5cf76a43b804)
+![diagram-usecase](https://github.com/user-attachments/assets/399b270d-278f-4784-99f9-5cf76a43b804)  
 
 ## Сценарий: Добавление покупателя
 1. Пользователь выбирает «Добавить покупателя».
@@ -13,12 +13,12 @@
 # Диаграммы деятельности
 
 ## Войти в систему
-![diagram-3](https://github.com/user-attachments/assets/808b7388-3ada-4484-8712-760b1aa0c367)
+![diagram-3](https://github.com/user-attachments/assets/808b7388-3ada-4484-8712-760b1aa0c367)  
 
 Процесс проверки учетных данных пользователя и входа.
 
 # Диаграмма классов
-![diagram-2](https://github.com/user-attachments/assets/7590ce0d-beb8-46c3-98a0-0d2d47b54065)
+![diagram-2](https://github.com/user-attachments/assets/7590ce0d-beb8-46c3-98a0-0d2d47b54065)  
 
 Краткое описание:
 
@@ -27,13 +27,13 @@
 - Связаны через id
 
 # Диаграммы последовательности
-![diagram4_1](https://github.com/user-attachments/assets/0db3746e-bda9-4c6c-9bc3-ef94ca5fe7da)
-![daigram4_2](https://github.com/user-attachments/assets/ede3c425-1c29-4ec1-8056-7eab99af56c2)
+![diagram4_1](https://github.com/user-attachments/assets/0db3746e-bda9-4c6c-9bc3-ef94ca5fe7da)  
+![daigram4_2](https://github.com/user-attachments/assets/ede3c425-1c29-4ec1-8056-7eab99af56c2)  
 
 Последовательное взаимодействие действующих классов и системы с базой данных
 
 # Диаграмма компонентов
-![diagram5](https://github.com/user-attachments/assets/11adddac-45cb-4c3f-8833-7bf14c4ce7d9)
+![diagram5](https://github.com/user-attachments/assets/11adddac-45cb-4c3f-8833-7bf14c4ce7d9)  
 Диаграмма компонентов отражает архитектуру программы, взаимодействие файлов программы, библиотек
 
 
